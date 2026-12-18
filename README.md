@@ -18,6 +18,14 @@
 
 </div>
 
+## 🎬 Demo
+
+https://github.com/user-attachments/assets/8dd6a7f2-1704-46d1-8d8c-fde613050aec
+
+[Download the video](WhatsApp%20Video%202026-12-18%20at%2017.13.30.mp4)
+
+---
+
 ## 📌 Executive Summary
 
 Government programs actively uplift marginalized communities by offering financial assistance and periodic exhibitions. However, once exhibitions conclude, micro-entrepreneurs face severe sales drop-offs. Transitioning to modern e-commerce platforms (ODOP, GeM, Amazon Karigar, Etsy) remains out of reach due to:
